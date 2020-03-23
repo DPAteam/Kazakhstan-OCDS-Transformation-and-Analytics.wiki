@@ -8,7 +8,7 @@
 | List of KPIs are visualised    | None| 
 | List of tables displayed               | Variables | 
 | Filter parameters | Buyer id, buyer name   | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/)[Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government | 
 
 _Figure 1 Buyer Profile_
@@ -40,7 +40,7 @@ _Figure 2 Geography of Buyer_
 | List of KPIs are visualised    | None| 
 | List of tables displayed               | Variables | 
 | Filter parameters | Bidder INN, Bidder Name    | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/)[Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
 | Intended user  | professional users, policymakers, the government | 
 
 _Figure 3 Bidder Profile_
@@ -56,7 +56,7 @@ _Figure 3 Bidder Profile_
 | List of KPIs are visualised    | Number of lots, lots value, average number of bids in a lot, non-resident bidders’ percentage * [KPI Methodology](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20190529_Kazakhstan_KPI_Methodology-%20Public%20Procurement%20Reporting%20Module%20-En.pdf)| 
 | List of tables displayed               | None | 
 | Filter parameters | Tender publication period, region (country), non-resident bidder, non-resident winner, non-resident disqualification, country | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/)[Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
 | Intended user  | professional users, policymakers, the government | 
 
 _Figure 4 Geography of Bidders_
