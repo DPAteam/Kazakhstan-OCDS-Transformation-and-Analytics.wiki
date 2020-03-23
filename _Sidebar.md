@@ -4,7 +4,7 @@
 
 **[Technological Solution and Implementation]()** 
 
-* [Explorer](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Explorer)
+** [Explorer](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Explorer)
   - [Planning stage]()
   - [Tender stage]()
   - [Contract stage]() 
