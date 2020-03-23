@@ -44,5 +44,7 @@ _Figure 2 Examples of planning tabs_
 _Figure 3 A set of plan execution dashboards_
 
 ![](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Plan%20execution%20dashboards.png)
-![](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Plan%20execution%20dashboards%202.png)
+
 ![](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Plan%20execution%20dashboards%203.png)
+
+![](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Plan%20execution%20dashboards%202.png)
