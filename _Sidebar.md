@@ -7,7 +7,7 @@
 **[Explorer](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Explorer)**
   - [Parties](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Parties)
   - [Planning stage](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Planning-stage)
-  - [Tender stage]()
+  - [Tender stage](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Tender-stage)
   - [Contract stage]() 
   - [Implementation stage]() 
   - [Other Reports]()
