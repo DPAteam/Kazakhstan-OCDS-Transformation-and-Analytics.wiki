@@ -17,7 +17,7 @@ _Figure 1 Contracts implementation _
 
 
 ---
-| Dashboard title     | Implementation | 
+| Dashboard title     | Implementation dashboards| 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement | A set of dashboards present information about the purchase goods, services and works from plans to the contract implementation by different government departments and public entities within their annual budget|
 | List graphs displayed            | Buyer rating, rating of procurement methods, subject-matters rating | 
