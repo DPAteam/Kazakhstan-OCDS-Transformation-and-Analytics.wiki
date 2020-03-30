@@ -31,4 +31,3 @@ _Figure 2 Contract amendments_
 
 ![](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Contracts%20amendments.png)
 
-
