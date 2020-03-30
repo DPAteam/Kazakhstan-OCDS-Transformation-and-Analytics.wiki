@@ -29,7 +29,7 @@ _Figure 1 EEC reports_
 | List of KPIs are visualised    | None | 
 | List of tables displayed               | None | 
 | Filter parameters | Any number of available filters   | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [ Information about lots]( https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) *[Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) *[ Implementation section](https://standard.open-contracting.org/latest/en/schema/reference/#implementation) with additional fields which are not covered by the standard| 
 | Intended user  | professional users | 
 
 _Figure 2 Report builder dashboard_
