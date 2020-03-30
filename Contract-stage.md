@@ -1,17 +1,17 @@
 ## Contract stage
 ---
 
-| Dashboard title     | Main dashboard   | 
+| Dashboard title     | Contracts Main dashboard   | 
 | :---                             |:---                | 
-|Dashboard purpose/problem statement | Dashboard contains basic KPIs, which reflect the state of play of public procurement in Kazakhstan in statistical terms. |
-| List of graphs displayed            | Procuring entities rating, rating of participants, dynamics, procurement methods, lot statuses, procurements rating  | 
-| List of KPIs are visualised    | Number of procedures, number of lots, lots value, number of procuring entities, number of bidders, total price reduction, price reduction percentage *[KPI Methodology](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20190529_Kazakhstan_KPI_Methodology-%20Public%20Procurement%20Reporting%20Module%20-En.pdf) | 
+|Dashboard purpose/problem statement | Contracts dashboard provides public contract information such as a number and a value of awarded public contracts and dynamic of contract signing across different procurement methods. |
+| List of graphs displayed            | Procurement methods types, contracts statuses, procurement subjects-matters, dynamics, buyer rating, supplier rating. | 
+| List of KPIs are visualised    | Number of contracts, contracts’ value *[KPI Methodology](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20190529_Kazakhstan_KPI_Methodology-%20Public%20Procurement%20Reporting%20Module%20-En.pdf) | 
 | List of tables displayed               | None| 
-| Filter parameters | Date, procuring entity, lot statuses, number of lots, number of procedures, subject-matter | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) with additional fields which are not covered by the standard. | 
+| Filter parameters | Contract signing date, contracts statuses, multi-year, one-year, with registration in the Treasury, without registration in the Treasury number of contracts | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) with additional fields which are not covered by the standard. | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 1 Main dashboard_
+_Figure 1 Contracts Main dashboard_
 
 ![](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Main%20dashboard.png)
 
