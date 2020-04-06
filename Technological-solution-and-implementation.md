@@ -1,7 +1,7 @@
 ## Technological solution and implementation
 -----
 <p>
-The developed solution extracts data from the existing eProcurement system and converts it to the OCDS standard while allowing the legacy solutions to continue running unaffected. Once the data has been converted to the OCDS it is consolidated in one database. A reporting module for public authorities has been set up, which access this data directly through an API. These modules allow users to analyse the eProcurement data and view it through a number of different angles and filters. The overall result is accessible to all government bodies and enforcement agencies with access control, to ensure that each type of user would have access to the appropriate level of public procurement information.
+The developed solution extracts data from the existing eProcurement system and converts it to the OCDS standard while allowing the legacy solutions to continue running unaffected. Once the data has been converted to the OCDS it is consolidated in one database. A reporting module for public authorities has been set up, which access this data directly through an API. This module allows users to analyse the eProcurement data and view it through a number of different angles and filters. The overall result is accessible to all government bodies and enforcement agencies with access control, to ensure that each type of user would have access to the appropriate level of public procurement information.
 
 -----
 
