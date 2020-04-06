@@ -27,7 +27,7 @@ The EBRD provides a pre-defined set of dashboards which provide different analyt
 Drawing on these dashboards, the data analytics tool - “Explorer” has been provided. The “Explorer” is built for public procurement analysts within the Ministry of Finance as well as other public administrations and is intended to support their decision-making. The Ministry makes use of Qlik Business Intelligence software in order to view the “Explorer” data. The standard set of dashboards provided by the EBRD was tailored according to the needs of the Ministry and according to the nature and quality of the data available. The Ministry is able to further develop its own aspects to measure and visualise according to their priorities. Using the “Explorer” tool, automated reports on public procurement in Kazakhstan can also be generated. 
 
 
-_Figure 2: Data analytics tools_
+_Figure 2: Data analytics tool_
 
 ![](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/BI%20purpose%20Data%20Audience.png)
 
