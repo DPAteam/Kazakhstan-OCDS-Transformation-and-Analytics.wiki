@@ -47,4 +47,4 @@ The EBRD-developed vision to achieve these objectives contains two primary point
 ---
 
 * [GitHub repository](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics)
-* [Summary case study]()
+* [Summary case study](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/SUMMARY_CASE%20STUDY_FOR%20GITHUB_KAZAKHSTAN_PUBLIC%20PROCUREMENT%20REPORTING%20MODULE.pptx)
